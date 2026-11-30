@@ -373,6 +373,36 @@
   },
   {
    "s": "Penny",
+   "i": "arance",
+   "p": 24.95,
+   "d": "2026-12-02",
+   "a": "2026-12-08",
+   "g": 2000,
+   "regions": [
+    "CZ"
+   ],
+   "src": {
+    "url": "https://www.penny.cz/category/vsechny-akce-99000000?page=1",
+    "letta": "2026-11-30"
+   }
+  },
+  {
+   "s": "Penny",
+   "i": "formaggio",
+   "p": 129.0,
+   "d": "2026-12-02",
+   "a": "2026-12-08",
+   "g": 100,
+   "regions": [
+    "CZ"
+   ],
+   "src": {
+    "url": "https://www.penny.cz/category/vsechny-akce-99000000?page=1",
+    "letta": "2026-11-30"
+   }
+  },
+  {
+   "s": "Penny",
    "i": "latte",
    "p": 11.9,
    "d": "2026-11-25",
@@ -382,7 +412,22 @@
     "CZ"
    ],
    "src": {
-    "url": "https://www.penny.cz/category/vsechny-akce-99000000?page=1",
+    "url": "https://www.penny.cz/category/vsechny-akce-99000000?page=2",
+    "letta": "2026-11-30"
+   }
+  },
+  {
+   "s": "Penny",
+   "i": "prosciutto",
+   "p": 169.0,
+   "d": "2026-12-02",
+   "a": "2026-12-08",
+   "g": 100,
+   "regions": [
+    "CZ"
+   ],
+   "src": {
+    "url": "https://www.penny.cz/category/vsechny-akce-99000000?page=2",
     "letta": "2026-11-30"
    }
   },
@@ -397,7 +442,7 @@
     "CZ"
    ],
    "src": {
-    "url": "https://www.penny.cz/category/vsechny-akce-99000000?page=1",
+    "url": "https://www.penny.cz/category/vsechny-akce-99000000?page=2",
     "letta": "2026-11-30"
    }
   },
@@ -427,7 +472,7 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=8",
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=7",
     "letta": "2026-11-30"
    }
   },
@@ -442,7 +487,7 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=10",
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=8",
     "letta": "2026-11-30"
    }
   },
@@ -457,7 +502,7 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=6",
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=4",
     "letta": "2026-11-30"
    }
   },
@@ -472,7 +517,7 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=6",
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=4",
     "letta": "2026-11-30"
    }
   },
@@ -487,7 +532,7 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=7",
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=6",
     "letta": "2026-11-30"
    }
   },
@@ -502,7 +547,7 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=6",
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=4",
     "letta": "2026-11-30"
    }
   },
@@ -532,7 +577,7 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=6",
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=4",
     "letta": "2026-11-30"
    }
   },
@@ -543,21 +588,6 @@
    "d": "2026-12-03",
    "a": "2026-12-09",
    "g": 140,
-   "regions": [
-    "HU"
-   ],
-   "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=7",
-    "letta": "2026-11-30"
-   }
-  },
-  {
-   "s": "Penny",
-   "i": "formaggio",
-   "p": 2741.6667,
-   "d": "2026-12-03",
-   "a": "2026-12-09",
-   "g": 120,
    "regions": [
     "HU"
    ],
@@ -577,7 +607,7 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=5",
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=4",
     "letta": "2026-11-30"
    }
   },
@@ -592,7 +622,7 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=6",
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=4",
     "letta": "2026-11-30"
    }
   },
@@ -607,7 +637,7 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=12",
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=10",
     "letta": "2026-11-30"
    }
   },
@@ -622,7 +652,7 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=7",
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=5",
     "letta": "2026-11-30"
    }
   },
@@ -637,7 +667,7 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=8",
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=6",
     "letta": "2026-11-30"
    }
   },
@@ -652,7 +682,7 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=17",
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=15",
     "letta": "2026-11-30"
    }
   },
@@ -667,7 +697,7 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=6",
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=5",
     "letta": "2026-11-30"
    }
   },
@@ -697,22 +727,7 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=9",
-    "letta": "2026-11-30"
-   }
-  },
-  {
-   "s": "Penny",
-   "i": "mele",
-   "p": 399.0,
-   "d": "2026-12-07",
-   "a": "2026-12-09",
-   "g": 1000,
-   "regions": [
-    "HU"
-   ],
-   "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=4",
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=8",
     "letta": "2026-11-30"
    }
   },
@@ -727,7 +742,7 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=16",
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=14",
     "letta": "2026-11-30"
    }
   },
@@ -742,7 +757,7 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=9",
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=7",
     "letta": "2026-11-30"
    }
   },
@@ -757,7 +772,7 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=9",
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=8",
     "letta": "2026-11-30"
    }
   },
@@ -772,7 +787,7 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=9",
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=8",
     "letta": "2026-11-30"
    }
   },
@@ -802,7 +817,7 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=7",
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=5",
     "letta": "2026-11-30"
    }
   },
@@ -817,7 +832,7 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=9",
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=8",
     "letta": "2026-11-30"
    }
   },
@@ -832,7 +847,7 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=12",
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=11",
     "letta": "2026-11-30"
    }
   },
@@ -877,7 +892,7 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=9",
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=8",
     "letta": "2026-11-30"
    }
   },
@@ -937,7 +952,7 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=9",
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=7",
     "letta": "2026-11-30"
    }
   },
@@ -952,7 +967,7 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=17",
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=16",
     "letta": "2026-11-30"
    }
   },
@@ -967,7 +982,7 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=8",
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=6",
     "letta": "2026-11-30"
    }
   },
@@ -1018,6 +1033,21 @@
   },
   {
    "s": "Penny",
+   "i": "cosce",
+   "p": 13.99,
+   "d": "2026-12-02",
+   "a": "2026-12-08",
+   "g": 0,
+   "regions": [
+    "RO"
+   ],
+   "src": {
+    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=18",
+    "letta": "2026-11-30"
+   }
+  },
+  {
+   "s": "Penny",
    "i": "fagioli",
    "p": 6.99,
    "d": "2026-12-02",
@@ -1057,7 +1087,7 @@
     "RO"
    ],
    "src": {
-    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=18",
+    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=17",
     "letta": "2026-11-30"
    }
   },
@@ -1102,7 +1132,7 @@
     "RO"
    ],
    "src": {
-    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=16",
+    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=15",
     "letta": "2026-11-30"
    }
   },
@@ -1117,7 +1147,7 @@
     "RO"
    ],
    "src": {
-    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=6",
+    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=5",
     "letta": "2026-11-30"
    }
   },
@@ -1177,7 +1207,7 @@
     "RO"
    ],
    "src": {
-    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=4",
+    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=3",
     "letta": "2026-11-30"
    }
   },
@@ -1207,7 +1237,7 @@
     "RO"
    ],
    "src": {
-    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=17",
+    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=16",
     "letta": "2026-11-30"
    }
   },
@@ -1237,7 +1267,7 @@
     "RO"
    ],
    "src": {
-    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=16",
+    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=15",
     "letta": "2026-11-30"
    }
   },
@@ -1252,7 +1282,7 @@
     "RO"
    ],
    "src": {
-    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=18",
+    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=17",
     "letta": "2026-11-30"
    }
   },
@@ -1272,5 +1302,5 @@
    }
   }
  ],
- "rev": "2026-11-30T09:21:13"
+ "rev": "2026-11-30T15:53:03"
 }
