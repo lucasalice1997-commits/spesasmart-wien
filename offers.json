@@ -1,118 +1,6 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-03",
  "offers": [
-  {
-   "s": "Lidl",
-   "i": "pollo",
-   "p": 8.49,
-   "d": "2026-11-30",
-   "a": "2026-12-02",
-   "g": 1000
-  },
-  {
-   "s": "Lidl",
-   "i": "spinaci",
-   "p": 2.78,
-   "d": "2026-11-30",
-   "a": "2026-12-02",
-   "g": 500
-  },
-  {
-   "s": "Lidl",
-   "i": "carote",
-   "p": 0.845,
-   "d": "2026-11-30",
-   "a": "2026-12-02",
-   "g": 2000
-  },
-  {
-   "s": "Lidl",
-   "i": "maiale",
-   "p": 7.216666666666667,
-   "d": "2026-11-30",
-   "a": "2026-12-02",
-   "g": 1800
-  },
-  {
-   "s": "Lidl",
-   "i": "tacchino",
-   "p": 8.725,
-   "d": "2026-11-30",
-   "a": "2026-12-02",
-   "g": 400
-  },
-  {
-   "s": "Lidl",
-   "i": "mozzarella",
-   "p": 5.16,
-   "d": "2026-11-30",
-   "a": "2026-12-02",
-   "g": 250
-  },
-  {
-   "s": "Lidl",
-   "i": "formaggio",
-   "p": 5.98,
-   "d": "2026-11-30",
-   "a": "2026-12-02",
-   "g": 500
-  },
-  {
-   "s": "Lidl",
-   "i": "prosciutto",
-   "p": 12.475,
-   "d": "2026-11-30",
-   "a": "2026-12-02",
-   "g": 400
-  },
-  {
-   "s": "Spar",
-   "i": "maiale",
-   "p": 7.99,
-   "d": "2026-11-19",
-   "a": "2026-12-02",
-   "g": 0
-  },
-  {
-   "s": "Spar",
-   "i": "pane",
-   "p": 2.58,
-   "d": "2026-11-19",
-   "a": "2026-12-02",
-   "g": 500
-  },
-  {
-   "s": "Spar",
-   "i": "pollo",
-   "p": 10.84,
-   "d": "2026-11-19",
-   "a": "2026-12-02",
-   "g": 700
-  },
-  {
-   "s": "Spar",
-   "i": "tacchino",
-   "p": 12.99,
-   "d": "2026-11-19",
-   "a": "2026-12-02",
-   "g": 0
-  },
-  {
-   "s": "Spar",
-   "i": "manzo",
-   "p": 7.98,
-   "d": "2026-11-19",
-   "a": "2026-12-02",
-   "g": 500
-  },
-  {
-   "s": "Spar",
-   "i": "formaggio",
-   "p": 9.9,
-   "d": "2026-11-19",
-   "a": "2026-12-02",
-   "g": 0
-  },
   {
    "s": "Penny",
    "i": "arance",
@@ -122,19 +10,7 @@
    "g": 1000,
    "src": {
     "url": "https://www.penny.at/kategorie/alle-angebote-99000000?page=2",
-    "letta": "2026-11-30"
-   }
-  },
-  {
-   "s": "Penny",
-   "i": "banane",
-   "p": 1.69,
-   "d": "2026-12-03",
-   "a": "2026-12-09",
-   "g": 0,
-   "src": {
-    "url": "https://www.penny.at/kategorie/alle-angebote-99000000?page=2",
-    "letta": "2026-11-30"
+    "letta": "2026-12-03"
    }
   },
   {
@@ -146,7 +22,19 @@
    "g": 1975,
    "src": {
     "url": "https://www.penny.at/kategorie/alle-angebote-99000000?page=1",
-    "letta": "2026-11-30"
+    "letta": "2026-12-03"
+   }
+  },
+  {
+   "s": "Penny",
+   "i": "cipolle",
+   "p": 0.66,
+   "d": "2026-12-10",
+   "a": "2026-12-16",
+   "g": 1500,
+   "src": {
+    "url": "https://www.penny.at/kategorie/alle-angebote-99000000?page=5",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -157,8 +45,8 @@
    "a": "2026-12-05",
    "g": 1000,
    "src": {
-    "url": "https://www.penny.at/kategorie/alle-angebote-99000000?page=4",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.at/kategorie/alle-angebote-99000000?page=3",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -170,7 +58,7 @@
    "g": 990,
    "src": {
     "url": "https://www.penny.at/kategorie/alle-angebote-99000000?page=1",
-    "letta": "2026-11-30"
+    "letta": "2026-12-03"
    }
   },
   {
@@ -181,8 +69,32 @@
    "a": "2026-12-09",
    "g": 1000,
    "src": {
-    "url": "https://www.penny.at/kategorie/alle-angebote-99000000?page=19",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.at/kategorie/alle-angebote-99000000?page=17",
+    "letta": "2026-12-03"
+   }
+  },
+  {
+   "s": "Penny",
+   "i": "funghi",
+   "p": 3.18,
+   "d": "2026-12-10",
+   "a": "2026-12-12",
+   "g": 500,
+   "src": {
+    "url": "https://www.penny.at/kategorie/alle-angebote-99000000?page=7",
+    "letta": "2026-12-03"
+   }
+  },
+  {
+   "s": "Penny",
+   "i": "latte",
+   "p": 0.8,
+   "d": "2026-12-10",
+   "a": "2026-12-12",
+   "g": 1000,
+   "src": {
+    "url": "https://www.penny.at/kategorie/alle-angebote-99000000?page=1",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -193,8 +105,8 @@
    "a": "2026-12-05",
    "g": 0,
    "src": {
-    "url": "https://www.penny.at/kategorie/alle-angebote-99000000?page=5",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.at/kategorie/alle-angebote-99000000?page=4",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -205,20 +117,56 @@
    "a": "2026-12-09",
    "g": 600,
    "src": {
-    "url": "https://www.penny.at/kategorie/alle-angebote-99000000?page=10",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.at/kategorie/alle-angebote-99000000?page=9",
+    "letta": "2026-12-03"
+   }
+  },
+  {
+   "s": "Penny",
+   "i": "maiale",
+   "p": 8.99,
+   "d": "2026-12-10",
+   "a": "2026-12-16",
+   "g": 0,
+   "src": {
+    "url": "https://www.penny.at/kategorie/alle-angebote-99000000?page=13",
+    "letta": "2026-12-03"
    }
   },
   {
    "s": "Penny",
    "i": "mandarini",
-   "p": 2.6846,
-   "d": "2026-11-26",
-   "a": "2026-12-02",
-   "g": 1300,
+   "p": 1.66,
+   "d": "2026-12-10",
+   "a": "2026-12-16",
+   "g": 1500,
    "src": {
-    "url": "https://www.penny.at/kategorie/alle-angebote-99000000?page=13",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.at/kategorie/alle-angebote-99000000?page=2",
+    "letta": "2026-12-03"
+   }
+  },
+  {
+   "s": "Penny",
+   "i": "manzo",
+   "p": 4.99,
+   "d": "2026-12-10",
+   "a": "2026-12-12",
+   "g": 1000,
+   "src": {
+    "url": "https://www.penny.at/kategorie/alle-angebote-99000000?page=7",
+    "letta": "2026-12-03"
+   }
+  },
+  {
+   "s": "Penny",
+   "i": "mozzarella",
+   "p": 5.19,
+   "d": "2026-12-11",
+   "a": "2026-12-12",
+   "g": 1000,
+   "src": {
+    "url": "https://www.penny.at/kategorie/alle-angebote-99000000?page=14",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -230,19 +178,19 @@
    "g": 1000,
    "src": {
     "url": "https://www.penny.at/kategorie/alle-angebote-99000000?page=2",
-    "letta": "2026-11-30"
+    "letta": "2026-12-03"
    }
   },
   {
    "s": "Penny",
-   "i": "pasta",
-   "p": 1.39,
-   "d": "2026-11-30",
-   "a": "2026-12-02",
-   "g": 1000,
+   "i": "patate",
+   "p": 0.716,
+   "d": "2026-12-10",
+   "a": "2026-12-16",
+   "g": 2500,
    "src": {
-    "url": "https://www.penny.at/kategorie/alle-angebote-99000000?page=1",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.at/kategorie/alle-angebote-99000000?page=16",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -254,43 +202,19 @@
    "g": 500,
    "src": {
     "url": "https://www.penny.at/kategorie/alle-angebote-99000000?page=1",
-    "letta": "2026-11-30"
-   }
-  },
-  {
-   "s": "Penny",
-   "i": "salmone",
-   "p": 15.9733,
-   "d": "2026-11-26",
-   "a": "2026-12-02",
-   "g": 375,
-   "src": {
-    "url": "https://www.penny.at/kategorie/alle-angebote-99000000?page=10",
-    "letta": "2026-11-30"
+    "letta": "2026-12-03"
    }
   },
   {
    "s": "Penny",
    "i": "salmone",
    "p": 19.9667,
-   "d": "2026-12-03",
-   "a": "2026-12-09",
+   "d": "2026-12-10",
+   "a": "2026-12-16",
    "g": 300,
    "src": {
-    "url": "https://www.penny.at/kategorie/alle-angebote-99000000?page=12",
-    "letta": "2026-11-30"
-   }
-  },
-  {
-   "s": "Penny",
-   "i": "tacchino",
-   "p": 10.8909,
-   "d": "2026-11-26",
-   "a": "2026-12-02",
-   "g": 550,
-   "src": {
-    "url": "https://www.penny.at/kategorie/alle-angebote-99000000?page=9",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.at/kategorie/alle-angebote-99000000?page=11",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -301,20 +225,8 @@
    "a": "2026-12-09",
    "g": 185,
    "src": {
-    "url": "https://www.penny.at/kategorie/alle-angebote-99000000?page=11",
-    "letta": "2026-11-30"
-   }
-  },
-  {
-   "s": "Penny",
-   "i": "uova",
-   "p": 3.3222,
-   "d": "2026-11-26",
-   "a": "2026-12-02",
-   "g": 900,
-   "src": {
-    "url": "https://www.penny.at/kategorie/alle-angebote-99000000?page=15",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.at/kategorie/alle-angebote-99000000?page=10",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -326,7 +238,7 @@
    "g": 1000,
    "src": {
     "url": "https://www.penny.at/kategorie/alle-angebote-99000000?page=3",
-    "letta": "2026-11-30"
+    "letta": "2026-12-03"
    }
   },
   {
@@ -337,8 +249,8 @@
    "a": "2026-12-09",
    "g": 1000,
    "src": {
-    "url": "https://www.penny.at/kategorie/alle-angebote-99000000?page=19",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.at/kategorie/alle-angebote-99000000?page=17",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -353,7 +265,7 @@
    ],
    "src": {
     "url": "https://www.penny.it/categorie/tutte-le-offerte-99000000?page=1",
-    "letta": "2026-11-30"
+    "letta": "2026-12-03"
    }
   },
   {
@@ -368,7 +280,7 @@
    ],
    "src": {
     "url": "https://www.penny.it/categorie/tutte-le-offerte-99000000?page=1",
-    "letta": "2026-11-30"
+    "letta": "2026-12-03"
    }
   },
   {
@@ -383,7 +295,7 @@
    ],
    "src": {
     "url": "https://www.penny.cz/category/vsechny-akce-99000000?page=1",
-    "letta": "2026-11-30"
+    "letta": "2026-12-03"
    }
   },
   {
@@ -398,22 +310,7 @@
    ],
    "src": {
     "url": "https://www.penny.cz/category/vsechny-akce-99000000?page=1",
-    "letta": "2026-11-30"
-   }
-  },
-  {
-   "s": "Penny",
-   "i": "latte",
-   "p": 11.9,
-   "d": "2026-11-25",
-   "a": "2026-12-01",
-   "g": 1000,
-   "regions": [
-    "CZ"
-   ],
-   "src": {
-    "url": "https://www.penny.cz/category/vsechny-akce-99000000?page=2",
-    "letta": "2026-11-30"
+    "letta": "2026-12-03"
    }
   },
   {
@@ -427,53 +324,23 @@
     "CZ"
    ],
    "src": {
-    "url": "https://www.penny.cz/category/vsechny-akce-99000000?page=2",
-    "letta": "2026-11-30"
-   }
-  },
-  {
-   "s": "Penny",
-   "i": "prosciutto",
-   "p": 199.0,
-   "d": "2026-11-25",
-   "a": "2026-12-01",
-   "g": 100,
-   "regions": [
-    "CZ"
-   ],
-   "src": {
-    "url": "https://www.penny.cz/category/vsechny-akce-99000000?page=2",
-    "letta": "2026-11-30"
-   }
-  },
-  {
-   "s": "Penny",
-   "i": "yogurt",
-   "p": 29.9,
-   "d": "2026-11-25",
-   "a": "2026-12-01",
-   "g": 1000,
-   "regions": [
-    "CZ"
-   ],
-   "src": {
     "url": "https://www.penny.cz/category/vsechny-akce-99000000?page=1",
-    "letta": "2026-11-30"
+    "letta": "2026-12-03"
    }
   },
   {
    "s": "Penny",
-   "i": "cavoletti",
-   "p": 820.0,
-   "d": "2026-11-26",
-   "a": "2026-12-02",
-   "g": 450,
+   "i": "broccoli",
+   "p": 798.0,
+   "d": "2026-12-12",
+   "a": "2026-12-13",
+   "g": 500,
    "regions": [
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=7",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=11",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -487,8 +354,23 @@
     "HU"
    ],
    "src": {
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=11",
+    "letta": "2026-12-03"
+   }
+  },
+  {
+   "s": "Penny",
+   "i": "cosce",
+   "p": 889.0,
+   "d": "2026-12-10",
+   "a": "2026-12-13",
+   "g": 0,
+   "regions": [
+    "HU"
+   ],
+   "src": {
     "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=8",
-    "letta": "2026-11-30"
+    "letta": "2026-12-03"
    }
   },
   {
@@ -502,8 +384,8 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=4",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=7",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -517,8 +399,8 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=4",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=7",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -532,23 +414,8 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=6",
-    "letta": "2026-11-30"
-   }
-  },
-  {
-   "s": "Penny",
-   "i": "formaggio",
-   "p": 1999.0,
-   "d": "2026-11-26",
-   "a": "2026-12-02",
-   "g": 0,
-   "regions": [
-    "HU"
-   ],
-   "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=4",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=9",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -563,22 +430,37 @@
    ],
    "src": {
     "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=1",
-    "letta": "2026-11-30"
+    "letta": "2026-12-03"
    }
   },
   {
    "s": "Penny",
    "i": "formaggio",
-   "p": 2247.5,
-   "d": "2026-11-30",
-   "a": "2026-12-02",
-   "g": 400,
+   "p": 2220.0,
+   "d": "2026-12-14",
+   "a": "2026-12-16",
+   "g": 450,
    "regions": [
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=4",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=7",
+    "letta": "2026-12-03"
+   }
+  },
+  {
+   "s": "Penny",
+   "i": "formaggio",
+   "p": 2284.2857,
+   "d": "2026-12-10",
+   "a": "2026-12-13",
+   "g": 700,
+   "regions": [
+    "HU"
+   ],
+   "src": {
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=6",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -592,8 +474,23 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=5",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=8",
+    "letta": "2026-12-03"
+   }
+  },
+  {
+   "s": "Penny",
+   "i": "formaggio",
+   "p": 2895.0,
+   "d": "2026-12-14",
+   "a": "2026-12-16",
+   "g": 200,
+   "regions": [
+    "HU"
+   ],
+   "src": {
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=7",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -607,8 +504,23 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=4",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=7",
+    "letta": "2026-12-03"
+   }
+  },
+  {
+   "s": "Penny",
+   "i": "formaggio",
+   "p": 3192.0,
+   "d": "2026-12-14",
+   "a": "2026-12-16",
+   "g": 125,
+   "regions": [
+    "HU"
+   ],
+   "src": {
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=7",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -622,8 +534,23 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=4",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=7",
+    "letta": "2026-12-03"
+   }
+  },
+  {
+   "s": "Penny",
+   "i": "funghi",
+   "p": 1198.6667,
+   "d": "2026-12-10",
+   "a": "2026-12-13",
+   "g": 750,
+   "regions": [
+    "HU"
+   ],
+   "src": {
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=12",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -637,8 +564,8 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=10",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=14",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -652,8 +579,8 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=5",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=8",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -667,8 +594,23 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=6",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=9",
+    "letta": "2026-12-03"
+   }
+  },
+  {
+   "s": "Penny",
+   "i": "latte",
+   "p": 319.0,
+   "d": "2026-12-10",
+   "a": "2026-12-16",
+   "g": 1000,
+   "regions": [
+    "HU"
+   ],
+   "src": {
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=8",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -682,8 +624,8 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=15",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=19",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -697,38 +639,38 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=5",
-    "letta": "2026-11-30"
-   }
-  },
-  {
-   "s": "Penny",
-   "i": "maiale",
-   "p": 1898.0,
-   "d": "2026-11-30",
-   "a": "2026-12-02",
-   "g": 500,
-   "regions": [
-    "HU"
-   ],
-   "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=3",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=8",
+    "letta": "2026-12-03"
    }
   },
   {
    "s": "Penny",
    "i": "mandarini",
-   "p": 549.0,
-   "d": "2026-12-05",
-   "a": "2026-12-06",
+   "p": 389.0,
+   "d": "2026-12-10",
+   "a": "2026-12-16",
    "g": 0,
    "regions": [
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=8",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=11",
+    "letta": "2026-12-03"
+   }
+  },
+  {
+   "s": "Penny",
+   "i": "mele",
+   "p": 349.0,
+   "d": "2026-12-10",
+   "a": "2026-12-13",
+   "g": 0,
+   "regions": [
+    "HU"
+   ],
+   "src": {
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=11",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -742,8 +684,38 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=14",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=18",
+    "letta": "2026-12-03"
+   }
+  },
+  {
+   "s": "Penny",
+   "i": "merluzzo",
+   "p": 2498.75,
+   "d": "2026-12-10",
+   "a": "2026-12-13",
+   "g": 800,
+   "regions": [
+    "HU"
+   ],
+   "src": {
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=10",
+    "letta": "2026-12-03"
+   }
+  },
+  {
+   "s": "Penny",
+   "i": "mozzarella",
+   "p": 2495.0,
+   "d": "2026-12-10",
+   "a": "2026-12-13",
+   "g": 200,
+   "regions": [
+    "HU"
+   ],
+   "src": {
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=7",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -757,8 +729,8 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=7",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=11",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -772,23 +744,38 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=8",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=11",
+    "letta": "2026-12-03"
    }
   },
   {
    "s": "Penny",
    "i": "noci",
-   "p": 4495.0,
-   "d": "2026-11-26",
-   "a": "2026-12-02",
-   "g": 200,
+   "p": 4290.0,
+   "d": "2026-12-10",
+   "a": "2026-12-16",
+   "g": 0,
    "regions": [
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=8",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=18",
+    "letta": "2026-12-03"
+   }
+  },
+  {
+   "s": "Penny",
+   "i": "pane",
+   "p": 698.0,
+   "d": "2026-12-14",
+   "a": "2026-12-16",
+   "g": 500,
+   "regions": [
+    "HU"
+   ],
+   "src": {
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=7",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -803,7 +790,7 @@
    ],
    "src": {
     "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=1",
-    "letta": "2026-11-30"
+    "letta": "2026-12-03"
    }
   },
   {
@@ -817,38 +804,53 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=5",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=8",
+    "letta": "2026-12-03"
    }
   },
   {
    "s": "Penny",
    "i": "peperoni",
-   "p": 969.0,
-   "d": "2026-12-05",
-   "a": "2026-12-06",
+   "p": 1299.0,
+   "d": "2026-12-10",
+   "a": "2026-12-13",
    "g": 0,
    "regions": [
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=8",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=12",
+    "letta": "2026-12-03"
    }
   },
   {
    "s": "Penny",
    "i": "peperoni",
    "p": 1598.0,
-   "d": "2026-12-07",
-   "a": "2026-12-09",
+   "d": "2026-12-14",
+   "a": "2026-12-16",
    "g": 500,
    "regions": [
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=11",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=14",
+    "letta": "2026-12-03"
+   }
+  },
+  {
+   "s": "Penny",
+   "i": "pere",
+   "p": 499.0,
+   "d": "2026-12-12",
+   "a": "2026-12-13",
+   "g": 0,
+   "regions": [
+    "HU"
+   ],
+   "src": {
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=8",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -863,52 +865,82 @@
    ],
    "src": {
     "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=2",
-    "letta": "2026-11-30"
+    "letta": "2026-12-03"
    }
   },
   {
    "s": "Penny",
    "i": "pollo",
    "p": 1699.0,
-   "d": "2026-12-07",
-   "a": "2026-12-09",
+   "d": "2026-12-12",
+   "a": "2026-12-13",
    "g": 0,
    "regions": [
     "HU"
    ],
    "src": {
     "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=3",
-    "letta": "2026-11-30"
+    "letta": "2026-12-03"
+   }
+  },
+  {
+   "s": "Penny",
+   "i": "pollo",
+   "p": 2284.2857,
+   "d": "2026-12-10",
+   "a": "2026-12-13",
+   "g": 700,
+   "regions": [
+    "HU"
+   ],
+   "src": {
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=10",
+    "letta": "2026-12-03"
+   }
+  },
+  {
+   "s": "Penny",
+   "i": "pomodori",
+   "p": 438.0,
+   "d": "2026-12-12",
+   "a": "2026-12-13",
+   "g": 500,
+   "regions": [
+    "HU"
+   ],
+   "src": {
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=12",
+    "letta": "2026-12-03"
    }
   },
   {
    "s": "Penny",
    "i": "pomodori",
    "p": 799.0,
-   "d": "2026-11-26",
-   "a": "2026-12-02",
+   "d": "2026-12-10",
+   "a": "2026-12-16",
    "g": 0,
    "regions": [
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=8",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=11",
+    "letta": "2026-12-03"
    }
   },
   {
    "s": "Penny",
    "i": "prosciutto",
-   "p": 3190.0,
-   "d": "2026-11-30",
-   "a": "2026-12-02",
+   "p": 3090.0,
+   "d": "2026-12-14",
+   "a": "2026-12-16",
    "g": 100,
    "regions": [
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=2",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=3",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -922,23 +954,23 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=4",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=5",
+    "letta": "2026-12-03"
    }
   },
   {
    "s": "Penny",
    "i": "prosciutto",
-   "p": 3990.0,
-   "d": "2026-11-26",
-   "a": "2026-12-02",
-   "g": 100,
+   "p": 3890.0,
+   "d": "2026-12-10",
+   "a": "2026-12-16",
+   "g": 0,
    "regions": [
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=1",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=19",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -952,38 +984,53 @@
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=7",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=10",
+    "letta": "2026-12-03"
+   }
+  },
+  {
+   "s": "Penny",
+   "i": "salmone",
+   "p": 2665.3333,
+   "d": "2026-12-10",
+   "a": "2026-12-16",
+   "g": 750,
+   "regions": [
+    "HU"
+   ],
+   "src": {
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=6",
+    "letta": "2026-12-03"
    }
   },
   {
    "s": "Penny",
    "i": "salmone",
    "p": 5399.0,
-   "d": "2026-12-03",
-   "a": "2026-12-06",
+   "d": "2026-12-10",
+   "a": "2026-12-13",
    "g": 0,
    "regions": [
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=16",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=19",
+    "letta": "2026-12-03"
    }
   },
   {
    "s": "Penny",
    "i": "yogurt",
-   "p": 485.7143,
-   "d": "2026-11-26",
-   "a": "2026-12-02",
-   "g": 175,
+   "p": 679.0,
+   "d": "2026-12-12",
+   "a": "2026-12-13",
+   "g": 1000,
    "regions": [
     "HU"
    ],
    "src": {
-    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=6",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.hu/category/oesszes-ajanlat-99000000?page=2",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -997,8 +1044,8 @@
     "RO"
    ],
    "src": {
-    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=2",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=1",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -1013,37 +1060,7 @@
    ],
    "src": {
     "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=1",
-    "letta": "2026-11-30"
-   }
-  },
-  {
-   "s": "Penny",
-   "i": "cipolle",
-   "p": 2.198,
-   "d": "2026-11-25",
-   "a": "2026-12-01",
-   "g": 5000,
-   "regions": [
-    "RO"
-   ],
-   "src": {
-    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=1",
-    "letta": "2026-11-30"
-   }
-  },
-  {
-   "s": "Penny",
-   "i": "cosce",
-   "p": 13.99,
-   "d": "2026-12-02",
-   "a": "2026-12-08",
-   "g": 0,
-   "regions": [
-    "RO"
-   ],
-   "src": {
-    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=18",
-    "letta": "2026-11-30"
+    "letta": "2026-12-03"
    }
   },
   {
@@ -1057,68 +1074,8 @@
     "RO"
    ],
    "src": {
-    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=15",
-    "letta": "2026-11-30"
-   }
-  },
-  {
-   "s": "Penny",
-   "i": "fagioli",
-   "p": 8.4471,
-   "d": "2026-11-25",
-   "a": "2026-12-01",
-   "g": 425,
-   "regions": [
-    "RO"
-   ],
-   "src": {
-    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=9",
-    "letta": "2026-11-30"
-   }
-  },
-  {
-   "s": "Penny",
-   "i": "fagioli",
-   "p": 8.975,
-   "d": "2026-11-25",
-   "a": "2026-12-01",
-   "g": 400,
-   "regions": [
-    "RO"
-   ],
-   "src": {
-    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=17",
-    "letta": "2026-11-30"
-   }
-  },
-  {
-   "s": "Penny",
-   "i": "fagioli",
-   "p": 9.49,
-   "d": "2026-11-25",
-   "a": "2026-12-01",
-   "g": 0,
-   "regions": [
-    "RO"
-   ],
-   "src": {
-    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=1",
-    "letta": "2026-11-30"
-   }
-  },
-  {
-   "s": "Penny",
-   "i": "formaggio",
-   "p": 34.98,
-   "d": "2026-11-25",
-   "a": "2026-12-01",
-   "g": 500,
-   "regions": [
-    "RO"
-   ],
-   "src": {
-    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=2",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=7",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -1132,8 +1089,8 @@
     "RO"
    ],
    "src": {
-    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=15",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=8",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -1147,38 +1104,8 @@
     "RO"
    ],
    "src": {
-    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=5",
-    "letta": "2026-11-30"
-   }
-  },
-  {
-   "s": "Penny",
-   "i": "mandarini",
-   "p": 9.99,
-   "d": "2026-11-25",
-   "a": "2026-12-01",
-   "g": 1000,
-   "regions": [
-    "RO"
-   ],
-   "src": {
-    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=1",
-    "letta": "2026-11-30"
-   }
-  },
-  {
-   "s": "Penny",
-   "i": "mele",
-   "p": 5.49,
-   "d": "2026-11-25",
-   "a": "2026-12-01",
-   "g": 0,
-   "regions": [
-    "RO"
-   ],
-   "src": {
-    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=1",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=3",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -1192,8 +1119,8 @@
     "RO"
    ],
    "src": {
-    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=2",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=1",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -1207,8 +1134,8 @@
     "RO"
    ],
    "src": {
-    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=3",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=2",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -1222,8 +1149,8 @@
     "RO"
    ],
    "src": {
-    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=9",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=5",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -1237,38 +1164,8 @@
     "RO"
    ],
    "src": {
-    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=16",
-    "letta": "2026-11-30"
-   }
-  },
-  {
-   "s": "Penny",
-   "i": "riso",
-   "p": 7.55,
-   "d": "2026-11-25",
-   "a": "2026-12-01",
-   "g": 1000,
-   "regions": [
-    "RO"
-   ],
-   "src": {
-    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=12",
-    "letta": "2026-11-30"
-   }
-  },
-  {
-   "s": "Penny",
-   "i": "salmone",
-   "p": 79.9,
-   "d": "2026-12-02",
-   "a": "2026-12-08",
-   "g": 0,
-   "regions": [
-    "RO"
-   ],
-   "src": {
-    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=15",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=9",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -1282,8 +1179,23 @@
     "RO"
    ],
    "src": {
-    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=17",
-    "letta": "2026-11-30"
+    "url": "https://www.penny.ro/categorie/oferte-speciale-99000000?page=9",
+    "letta": "2026-12-03"
+   }
+  },
+  {
+   "s": "Billa",
+   "i": "formaggio",
+   "p": 9.5,
+   "d": "2026-12-07",
+   "a": "2026-12-13",
+   "g": 0,
+   "regions": [
+    "SK"
+   ],
+   "src": {
+    "url": "https://www.billa.sk/produkty/leaflet-99000000?page=1",
+    "letta": "2026-12-03"
    }
   },
   {
@@ -1298,9 +1210,9 @@
    ],
    "src": {
     "url": "https://www.billa.sk/produkty/leaflet-99000000?page=1",
-    "letta": "2026-11-30"
+    "letta": "2026-12-03"
    }
   }
  ],
- "rev": "2026-11-30T15:53:03"
+ "rev": "2026-12-03T04:04:30"
 }
