@@ -1,10 +1,10 @@
 {
- "v": 67,
- "data": "2026-12-07",
+ "v": 68,
+ "data": "2026-12-09",
  "file": {
-  "index.html": "f5cb250da0f579f735ffa92c16fd5eaa425f3b70b277f1ff2554142d2bf7b2f5",
-  "offers.json": "6972c96afe052daf04aa32bc48e916e40f9fd254f16894b466cef2fd220ad1fe",
-  "sw.js": "91c7c74cedfc7c8b3b587a0a48d32d07fb498ce3e33531dfe721737c157cdca1",
+  "index.html": "d8cafa31612d444c488981172d574d66f7c75f114caf6d4e6707b4dc9ece915f",
+  "offers.json": "8b134bd1b0d2b7c51524c2003d844ebac87e98487c31c874f62e0df278778904",
+  "sw.js": "016032a112a66b209f5ab0354a6aa4b4cebda82a37d0fce7ecc2b8676451bb60",
   "manifest.webmanifest": "654388d1d8a474f3a13e3d1cb92d02f49b53c73c47a94589a5a95d2b074a0ad6",
   "icon-192.png": "514bb017b92232fcd1884bc550dbfd88384c594559366e4b00dc12e726723231",
   "icon-512.png": "35902cfcc44aae0ae7f9497848c9dfcf3a1df26fec467830860ddd95756bf760",
